@@ -1,0 +1,171 @@
+
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #F8FAFC;
+    color: #1E293B;
+}
+
+
+
+.hero {
+    min-height: 400px;
+
+    background-image:
+        linear-gradient(
+            rgba(15, 23, 42, 0.7),
+            rgba(124, 58, 237, 0.5)
+        ),
+        url('https://img.magnific.com/free-photo/snowy-summit-landscape_198169-181.jpg?semt=ais_hybrid&w=740&q=80');
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 40px;
+}
+
+.hero-content h1 {
+    color: white;
+    font-size: 42px;
+}
+
+.hero-content p {
+    color: white;
+    font-size: 20px;
+}
+
+.hero-btn {
+    background-color: #A855F7;
+    color: white;
+    border: none;
+    padding: 14px 28px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.hero-btn:hover {
+    background-color: #7C3AED;
+}
+
+
+
+.tariffs {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.tariffs h2 {
+    color: #7C3AED;
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background-color: white;
+    width: 280px;
+    padding: 30px;
+    border-radius: 14px;
+
+    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.08);
+
+    transition: box-shadow 0.3s, transform 0.3s;
+}
+
+.card:hover {
+    box-shadow: 0 10px 25px rgba(15, 23, 42, 0.18);
+    transform: translateY(-5px);
+}
+
+.card h3 {
+    color: #7C3AED;
+    font-size: 24px;
+}
+
+.price {
+    color: #A855F7;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.card button {
+    background-color: #7C3AED;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.card button:hover {
+    background-color: #A855F7;
+}
+
+
+.glass-section {
+    min-height: 400px;
+
+    background: linear-gradient(
+        135deg,
+        #7C3AED,
+        #A855F7,
+        #EC4899
+    );
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 40px 20px;
+}
+
+.glass-card {
+    width: 350px;
+    padding: 35px;
+
+    background: rgba(255, 255, 255, 0.25);
+
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 18px;
+
+    color: white;
+    text-align: center;
+}
+
+.glass-card h2 {
+    font-size: 26px;
+}
+
+.glass-card p {
+    line-height: 1.6;
+}
+
+.glass-card button {
+    background-color: white;
+    color: #7C3AED;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
