@@ -1,0 +1,90 @@
+
+
+body {
+    background-color: #F8FAFC;
+    font-family: Arial, sans-serif;
+    padding: 30px;
+}
+
+h1 {
+    color: #7C3AED;
+}
+
+
+.btn {
+    padding: 12px 24px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    font-size: 16px;
+    margin: 5px;
+}
+
+
+.btn-primary {
+    background-color: #7C3AED;
+    color: white;
+}
+
+.btn-primary:hover {
+    background-color: #6D28D9;
+}
+
+.btn-primary:active {
+    background-color: #5B21B6;
+}
+
+.btn-secondary {
+    background-color: #E2E8F0;
+    color: #1E293B;
+}
+
+.btn-secondary:hover {
+    background-color: #CBD5E1;
+}
+
+.btn-secondary:active {
+    background-color: #94A3B8;
+}
+
+
+.nav-menu {
+    display: flex;
+    gap: 25px;
+    padding: 15px;
+    background-color: white;
+    border-radius: 10px;
+}
+
+.nav-menu li {
+    list-style: none;
+}
+
+.nav-link {
+    color: #1E293B;
+    text-decoration: none;
+    padding-bottom: 5px;
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+    color: #7C3AED;
+    border-bottom: 2px solid #7C3AED;
+}
+
+.nav-link.active {
+    color: #7C3AED;
+    font-weight: bold;
+    border-bottom: 2px solid #7C3AED;
+}
+
+
+#main-content .text {
+    color: #1E293B;
+}
+
+
+#main-content .text.promo-text {
+    color: #7C3AED;
+}
